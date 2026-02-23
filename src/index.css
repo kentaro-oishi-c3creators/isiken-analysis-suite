@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+    :root {
+        --bg-app: theme('colors.slate.50');
+        --text-main: theme('colors.slate.900');
+        --text-muted: theme('colors.slate.500');
+        --glass-bg: rgba(255, 255, 255, 0.7);
+        --glass-border: rgba(203, 213, 225, 0.5);
+        --glass-shadow: 0 8px 30px rgb(0, 0, 0, 0.04);
+        --card-hover: rgba(255, 255, 255, 0.9);
+        --border-subtle: theme('colors.slate.200');
+    }
+
+    .dark {
+        --bg-app: theme('colors.slate.950');
+        --text-main: theme('colors.slate.200');
+        --text-muted: theme('colors.slate.500');
+        --glass-bg: rgba(15, 23, 42, 0.5);
+        --glass-border: rgba(255, 255, 255, 0.05);
+        --glass-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        --card-hover: rgba(255, 255, 255, 0.02);
+        --border-subtle: rgba(255, 255, 255, 0.05);
+    }
+
+    body {
+        background-color: var(--bg-app);
+        color: var(--text-main);
+        @apply antialiased selection:bg-indigo-500/20 transition-colors duration-500;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 rounded-full hover:bg-slate-400 dark:bg-slate-800 dark:hover:bg-slate-700 transition-colors;
+}
+
+.glass-card {
+    background-color: var(--glass-bg);
+    backdrop-filter: blur(16px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    @apply rounded-3xl transition-all duration-500;
+}
+
+.glass-hover {
+    @apply hover:shadow-xl transition-all duration-300;
+}
+
+.glass-hover:hover {
+    background-color: var(--card-hover);
+}
+
+.text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-slate-200 dark:bg-slate-800 rounded-full;
+}
+
+.dark .text-white-target {
+    color: theme('colors.white');
+}
+
+.text-white-target {
+    color: theme('colors.slate.900');
+}

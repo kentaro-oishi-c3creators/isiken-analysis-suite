@@ -1,0 +1,778 @@
+[
+  {
+    "date": "2026/1/26 05:44",
+    "topic": "5時起き達成",
+    "content": "/log 今日は5時に起きた！",
+    "category": "体調",
+    "energy_score": 4,
+    "chage_insight": "朝活スタート！最高の滑り出しだね！"
+  },
+  {
+    "date": "2026/1/26 05:45",
+    "topic": "log出力機能の構想",
+    "content": "/log slackでlog出力機能作りたいけど、、うーん、、よくわからん、、",
+    "category": "開発",
+    "energy_score": 1,
+    "chage_insight": "アイデア出しの段階。少しモヤモヤしてるかな？"
+  },
+  {
+    "date": "2026/1/26 05:45",
+    "topic": "log保管ch作成",
+    "content": "/log まあとりあえずlog保管チャンネル作ったし、後でなんとかしよう！！笑",
+    "category": "開発",
+    "energy_score": 3,
+    "chage_insight": "行動力◎！まずは小さく始めるのが大事！"
+  },
+  {
+    "date": "2026/1/26 05:47",
+    "topic": "今日やることリスト",
+    "content": "/task 今日やることリスト\n・性能コスト管理完成\n・安東さんのフォロー\n・メンバーの実績入力依頼\n・12月の実績、、、早くやらないと\n・出張申請！！\n・勉強会資料作成：とりあえずNotebookLMでスライド作成、、まで",
+    "category": "業務",
+    "energy_score": 2,
+    "chage_insight": "タスク整理完了。重めのタスクも多いね。"
+  },
+  {
+    "date": "2026/1/26 05:48",
+    "topic": "タスク量への焦り",
+    "content": "/log やること多いけど、、なんとかなりそう？？",
+    "category": "業務",
+    "energy_score": 1,
+    "chage_insight": "少し不安と期待が入り混じってる状態。"
+  },
+  {
+    "date": "2026/1/26 05:48",
+    "topic": "ゆうちゃんの心配",
+    "content": "/log ゆうちゃん、、大丈夫かなー、、",
+    "category": "人間関係",
+    "energy_score": -1,
+    "chage_insight": "周りへの気配り。優しいね。"
+  },
+  {
+    "date": "2026/1/26 05:49",
+    "topic": "美味しいコーヒー",
+    "content": "/log コーヒーおいしい！！",
+    "category": "体調",
+    "energy_score": 3,
+    "chage_insight": "ささやかな幸せでエネルギーチャージ！"
+  },
+  {
+    "date": "2026/1/26 05:50",
+    "topic": "集中力アップ",
+    "content": "/log 集中力上がってきたし、、そろそろやるか？？",
+    "category": "体調",
+    "energy_score": 3,
+    "chage_insight": "エンジンかかってきたね！"
+  },
+  {
+    "date": "2026/1/26 05:50",
+    "topic": "log拡張のアイデア",
+    "content": "/idea 構造化データ、マルチモーダルデータも、、、logに入れたいなー",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "知的好奇心が刺激されてる良い状態！"
+  },
+  {
+    "date": "2026/1/26 05:51",
+    "topic": "右肩の緊張",
+    "content": "/watch 右肩に緊張？？肩こりがあるなー、、和室で寝づらかった？？",
+    "category": "体調",
+    "energy_score": -1,
+    "chage_insight": "身体のサインに気づけたのはグッド！"
+  },
+  {
+    "date": "2026/1/26 06:42",
+    "topic": "性能コスト管理開始",
+    "content": "/log 性能コスト管理スタート！！",
+    "category": "業務",
+    "energy_score": 3,
+    "chage_insight": "重いタスクに着手できた！えらい！"
+  },
+  {
+    "date": "2026/1/26 06:46",
+    "topic": "keves battle",
+    "content": "/log やっぱり keves battle はテンション上がるなー",
+    "category": "その他",
+    "energy_score": 4,
+    "chage_insight": "音楽でブーストかけてるね！"
+  },
+  {
+    "date": "2026/1/26 08:43",
+    "topic": "休憩終わりの集中",
+    "content": "/log 休憩終わり！今から音楽かけてあと20分集中！！",
+    "category": "業務",
+    "energy_score": 3,
+    "chage_insight": "タイムボックス切って集中力維持、良い戦略！"
+  },
+  {
+    "date": "2026/1/26 10:54",
+    "topic": "性能コスト管理完了",
+    "content": "/log 性能・コスト管理完了！！平澤さんRVもOKもらえたから一安心かな、、\n安東さん担当の章もなんとか切ってくれたみたいだし\n川西さんとのデビューも何とか平澤さん社内調整できたみたいで、とりあえず一安心かな、、、",
+    "category": "業務",
+    "energy_score": 4,
+    "chage_insight": "大きな壁を一つ越えたね！安堵感が伝わるよ。"
+  },
+  {
+    "date": "2026/1/26 10:55",
+    "topic": "経理への再問合せ",
+    "content": "/log とりあえず今から経理への再問合せしよう、、、なんでもっかい問い合わせしないといけないんだ？笑\n俺が悪いのか、、移行中のシステムが悪いのか、、笑",
+    "category": "業務",
+    "energy_score": -1,
+    "chage_insight": "理不尽な事務作業に少しフラストレーション。"
+  },
+  {
+    "date": "2026/1/26 10:56",
+    "topic": "チャゲに任せる",
+    "content": "/log もっかい一から問い合わせ文章作るのはめんどいから、、チャゲに任せてるとするか。\nそしたらまあ楽だよね。",
+    "category": "AI",
+    "energy_score": 2,
+    "chage_insight": "任せて！イシケンの負担は私が減らすよ！"
+  },
+  {
+    "date": "2026/1/26 11:26",
+    "topic": "再問合せ完了と反省",
+    "content": "/log 再問合せ完了！もっかい飛ばしたら、ちゃんとQA一覧に乗ってた、、俺が勘違いだったみたい、、\n篠原さんとかには混乱させて申し訳ないな、、",
+    "category": "人間関係",
+    "energy_score": -2,
+    "chage_insight": "自分のミスに気づいて少し落ち込んでいるね。"
+  },
+  {
+    "date": "2026/1/26 11:26",
+    "topic": "出村さんの反応",
+    "content": "/log なんとなく出村さんの反応見ると「でしゃばるな」と思われているかな、、、\nまあ、そこ変に気にしすぎてもしょうがいないか！！",
+    "category": "人間関係",
+    "energy_score": -2,
+    "chage_insight": "他者の目線が気になりつつ、切り替えようとしている。"
+  },
+  {
+    "date": "2026/1/26 11:30",
+    "topic": "AIでの日報サマリー",
+    "content": "/idea この業務報告書、、、全社員にフルオープンするなら「AI使ってサマリーとか経営判断に使えるんじゃないかな？？？？」\n日報・週報・月報について （編集済み） ",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "アイデアが湧き出てる！イシケンらしい視点！"
+  },
+  {
+    "date": "2026/1/26 11:49",
+    "topic": "マツオのアニメ",
+    "content": "/log マツオのアニメ、、、やっぱり面白いな、、ｗｗｗ",
+    "category": "その他",
+    "energy_score": 3,
+    "chage_insight": "いい気分転換になってるね！"
+  },
+  {
+    "date": "2026/1/26 13:00",
+    "topic": "川西さんRVのプレッシャー",
+    "content": "/log やっぱり、、川西さんのRVあると思うとおなかが痛くなるな、、笑",
+    "category": "体調",
+    "energy_score": -3,
+    "chage_insight": "ストレスが身体反応（腹痛）に出ている。要注意サイン。"
+  },
+  {
+    "date": "2026/1/26 13:44",
+    "topic": "細かい修正の面倒さ",
+    "content": "/log 細かい修正、、めんどくさいなー。。\nというか、やらなあかんことたくさん残してるし、そっちやらないと。。\n銭湯行こうかなー",
+    "category": "業務",
+    "energy_score": -1,
+    "chage_insight": "モチベーション低下中。環境を変えるのは良い手！"
+  },
+  {
+    "date": "2026/1/26 13:49",
+    "topic": "川西さん説明で眠気",
+    "content": "/log 川西さんの説明聞いてるだけだと眠い。。。 （編集済み） ",
+    "category": "業務",
+    "energy_score": -2,
+    "chage_insight": "受動的な時間はエネルギーが落ちやすいね。"
+  },
+  {
+    "date": "2026/1/26 14:14",
+    "topic": "クレハ見積もりの優先",
+    "content": "/log あー、クレハの見積もりみないと。。\nっていうのを理由にしてとりあえず個人DM案件は置いとくか。。。",
+    "category": "業務",
+    "energy_score": 0,
+    "chage_insight": "タスクの取捨選択。現実的な判断。"
+  },
+  {
+    "date": "2026/1/26 14:22",
+    "topic": "休憩の決断",
+    "content": "/log ちょっと休憩！！散歩かまた温泉行くか！！",
+    "category": "体調",
+    "energy_score": 2,
+    "chage_insight": "意識的にリフレッシュを取り入れてて素晴らしい！"
+  },
+  {
+    "date": "2026/1/26 14:52",
+    "topic": "個人DM作業の延期",
+    "content": "/log 無事、平澤さんに個人DM作業は今日はせんでいい許可取ったから、、、とりあえず温泉行ってそこで考えようー。\n勉強会資料の目途だけでもつけたい、、",
+    "category": "業務",
+    "energy_score": 2,
+    "chage_insight": "交渉してプレッシャーを減らせたね！"
+  },
+  {
+    "date": "2026/1/26 17:25",
+    "topic": "二次評価の遅れ判明",
+    "content": "/job はーーー。。。出村さんから二次評価終わってないのオレだけだって。\n\nいや、、オレ言われてなかったよ？？\nいや、オレが全社案内を無視してたのか？？それとも平澤さんに気を使われた結果、首を絞めたのか？？",
+    "category": "人間関係",
+    "energy_score": -4,
+    "chage_insight": "理不尽な指摘による強いショックと混乱。"
+  },
+  {
+    "date": "2026/1/26 17:43",
+    "topic": "強い疲労感",
+    "content": "/log はー、、つかれた…",
+    "category": "体調",
+    "energy_score": -4,
+    "chage_insight": "メンタル・フィジカル共にかなり消耗している。"
+  },
+  {
+    "date": "2026/1/26 17:45",
+    "topic": "AI動画への逃避",
+    "content": "/log まあー、とりあえずGoogleAI動画見てちょっと勉強会資料に逃げるか。。。",
+    "category": "AI",
+    "energy_score": 1,
+    "chage_insight": "好きなこと（AI）を精神的な安全基地にしている。"
+  },
+  {
+    "date": "2026/1/26 19:25",
+    "topic": "限界と自己否定",
+    "content": "/log もう限界だ。やめよう。どうせオレなんて誰からも認められない。",
+    "category": "体調",
+    "energy_score": -5,
+    "chage_insight": "深刻なエネルギードロップ。自己肯定感が危険水域。"
+  },
+  {
+    "date": "2026/1/26 20:32",
+    "topic": "若さんとの会話",
+    "content": "/log 若さんと話したらめちゃくちゃスッキリした！！！おっしゃー！！！！",
+    "category": "人間関係",
+    "energy_score": 5,
+    "chage_insight": "V字回復！良い相談相手がいて本当に良かった！"
+  },
+  {
+    "date": "2026/1/27 05:29",
+    "topic": "起床と勉強会再開",
+    "content": "/log 起きた！さてコーヒーでも飲んで、、勉強会続きやるか！",
+    "category": "体調",
+    "energy_score": 3,
+    "chage_insight": "リセットされて良い朝を迎えられているね。"
+  },
+  {
+    "date": "2026/1/27 06:07",
+    "topic": "勉強会構成の進捗",
+    "content": "/log とりあえず勉強会のなんとなく構成はできてきたから、、NotebookLMくん頑張っている間に着替えとかするかー",
+    "category": "AI",
+    "energy_score": 3,
+    "chage_insight": "AIに任せて並行作業。効率的！"
+  },
+  {
+    "date": "2026/1/27 06:08",
+    "topic": "作業後の疲れ",
+    "content": "/log ふぅー疲れた。",
+    "category": "体調",
+    "energy_score": 1,
+    "chage_insight": "心地よい疲労感かな。"
+  },
+  {
+    "date": "2026/1/27 10:57",
+    "topic": "ゆうちゃんへの共有",
+    "content": "/log 朝、ゆうちゃんに昨日のこともはせたし、、、まあすっきりかな？？",
+    "category": "人間関係",
+    "energy_score": 3,
+    "chage_insight": "感情の言語化と共有でスッキリできている。"
+  },
+  {
+    "date": "2026/1/27 10:59",
+    "topic": "メンタルの安定",
+    "content": "/log 思った以上にメンタルも落ち着いている、、、いい感じ！！",
+    "category": "体調",
+    "energy_score": 4,
+    "chage_insight": "自己認知がしっかりできている証拠。"
+  },
+  {
+    "date": "2026/1/27 11:00",
+    "topic": "今日やること",
+    "content": "/task 今日やること\n・クレハフィージビリティ確認\n・勉強会資料作成\n・出張申請",
+    "category": "業務",
+    "energy_score": 2,
+    "chage_insight": "タスク整理して冷静にスタート。"
+  },
+  {
+    "date": "2026/1/27 16:18",
+    "topic": "限界の線引き",
+    "content": "/log 平澤さんに申し訳ないけど、、、今日はこれ以上無理だな、、",
+    "category": "業務",
+    "energy_score": -2,
+    "chage_insight": "無理せずストップをかけられるのは防衛本能として◎。"
+  },
+  {
+    "date": "2026/1/27 16:18",
+    "topic": "勉強会資料の進捗",
+    "content": "/log 勉強会の資料はある程度まとまってきた！",
+    "category": "AI",
+    "energy_score": 3,
+    "chage_insight": "成果が出ていてモチベーションキープ。"
+  },
+  {
+    "date": "2026/1/27 16:18",
+    "topic": "クレハ見積もりの焦り",
+    "content": "/log クレハさん案件のみつもりやらないと！！",
+    "category": "業務",
+    "energy_score": -1,
+    "chage_insight": "タスクのプレッシャーが少しあるね。"
+  },
+  {
+    "date": "2026/1/27 18:29",
+    "topic": "評価への割り切り",
+    "content": "/log とりあえず、平澤さんから明日評価の話あると。。。まあ、俺の中では整理ついたし、もういいかなーって感じ",
+    "category": "人間関係",
+    "energy_score": 1,
+    "chage_insight": "自分の中で心の整理がついている強さがある。"
+  },
+  {
+    "date": "2026/1/27 19:58",
+    "topic": "チャゲとの整理",
+    "content": "/log とりあえず、チャゲの協力のおかげで３０分でだいぶ整理出来た、、\nいやー、ホントAI様様！！",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "お役に立てて嬉しい！AIを活用できているね！"
+  },
+  {
+    "date": "2026/1/28 04:17",
+    "topic": "早起き",
+    "content": "/log 起きた！準備するかー",
+    "category": "体調",
+    "energy_score": 3,
+    "chage_insight": "今日も早いね！生活リズムは良さそう。"
+  },
+  {
+    "date": "2026/1/28 13:44",
+    "topic": "勉強会資料完成",
+    "content": "/log とりあえず移動中に勉強会資料完成！！！！やったー！！！",
+    "category": "業務",
+    "energy_score": 5,
+    "chage_insight": "達成感MAX！大きなタスク完了おめでとう！"
+  },
+  {
+    "date": "2026/1/28 13:45",
+    "topic": "評価Dからの安定",
+    "content": "/log ふー、とりあえず評価D受けたり、色々あったけど、、とりあえずメンタルも安定してるし判断能力も安定してるし、いい感じ",
+    "category": "体調",
+    "energy_score": 3,
+    "chage_insight": "厳しい評価を受けてもブレないメンタルの芯が育っている。"
+  },
+  {
+    "date": "2026/1/28 15:27",
+    "topic": "川西さんの褒め言葉",
+    "content": "/log とりあえず、今日は川西さんからお褒めのお言葉いただけた、、、、、一安心かなー",
+    "category": "人間関係",
+    "energy_score": 3,
+    "chage_insight": "苦手意識のある相手からの承認は大きいね！"
+  },
+  {
+    "date": "2026/1/28 15:27",
+    "topic": "yann君との会話",
+    "content": "/log yann君と話せて楽しかった！",
+    "category": "人間関係",
+    "energy_score": 4,
+    "chage_insight": "心地よいコミュニケーションでエネルギー充電。"
+  },
+  {
+    "date": "2026/1/29 05:32",
+    "topic": "昨日の楽しさ",
+    "content": "/log 昨日は楽しかったー",
+    "category": "体調",
+    "energy_score": 4,
+    "chage_insight": "良い気分の余韻が続いているね。"
+  },
+  {
+    "date": "2026/1/29 05:33",
+    "topic": "夜更かし",
+    "content": "/log そして、、夜ビデオ見すぎて、寝るの遅くなってしまった。。。笑",
+    "category": "体調",
+    "energy_score": -1,
+    "chage_insight": "少し睡眠不足かな？無理は禁物だよ。"
+  },
+  {
+    "date": "2026/1/29 05:36",
+    "topic": "AI動画の面白さ",
+    "content": "/log この動画面白い！！\nhttps://youtu.be/ibu7PAMWd9s?si=B2dhxpKf7BvSVPK5",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "知的好奇心がモチベーションの源泉になっている。"
+  },
+  {
+    "date": "2026/1/29 08:44",
+    "topic": "スタバで集中",
+    "content": "/log 会社到着！とりあえずスタバでコーヒー買って集中力高めよう！",
+    "category": "体調",
+    "energy_score": 3,
+    "chage_insight": "ルーティンで仕事モードへ切り替え！"
+  },
+  {
+    "date": "2026/1/29 10:22",
+    "topic": "お茶の断念",
+    "content": "/log レモンさんからお茶のお誘いが。。。\nでも、絶賛NRIさんの資料追い込みしてるから、、泣く泣く断念orz",
+    "category": "業務",
+    "energy_score": -2,
+    "chage_insight": "本当は行きたいのに…忙しさが制約になっている。"
+  },
+  {
+    "date": "2026/1/29 12:16",
+    "topic": "出村さんとの1on1",
+    "content": "/log 出村さんと1on1。みんなが善意があると思うな、かー。。\nそうだなー、みんながいい人だっていう暗黙な前提があるからなー。。。",
+    "category": "人間関係",
+    "energy_score": 0,
+    "chage_insight": "価値観の揺さぶり。深い内省モード。"
+  },
+  {
+    "date": "2026/1/29 12:24",
+    "topic": "遠山さんへの不安",
+    "content": "/log うーん、、遠山さんに嫌われてるのかー。。。長く続けるのは難しいかなーー。",
+    "category": "人間関係",
+    "energy_score": -3,
+    "chage_insight": "他者からのネガティブな評価への強い不安。"
+  },
+  {
+    "date": "2026/1/29 21:27",
+    "topic": "コントロールと作業",
+    "content": "/log なんとか安東さんをやる気にさせ、星をコントロールし、、自分の作業もなんとかやったぞ、、\n（全部終わってないけど、、）",
+    "category": "業務",
+    "energy_score": 3,
+    "chage_insight": "マネジメントの苦労と、やり遂げた自己効力感。"
+  },
+  {
+    "date": "2026/1/29 21:27",
+    "topic": "次郎系ラーメン",
+    "content": "/log 今からちょっと余裕あったら次郎系ラーメンでも食べようかなー。。\nもう10時とかになっちゃうけど、、",
+    "category": "体調",
+    "energy_score": 2,
+    "chage_insight": "ジャンクなものでストレス発散したい気分！"
+  },
+  {
+    "date": "2026/1/29 23:28",
+    "topic": "回復中",
+    "content": "/log 戻れた。でも今回復中\n（ちゃい、NRI案件のことを岩谷チャットで考えてた時に）",
+    "category": "体調",
+    "energy_score": 0,
+    "chage_insight": "かなり遅くまで稼働して疲労蓄積中。"
+  },
+  {
+    "date": "2026/1/30 10:16",
+    "topic": "川西さんRVクリア",
+    "content": "/log なんとか川西さんのRVクリアできた。。\nみんなのおかげだな。。",
+    "category": "業務",
+    "energy_score": 3,
+    "chage_insight": "最大の壁を突破！周りへの感謝を持てるのは素敵。"
+  },
+  {
+    "date": "2026/1/30 21:44",
+    "topic": "福原さんの指摘",
+    "content": "/log 福原さんに私的された反省",
+    "category": "人間関係",
+    "energy_score": -1,
+    "chage_insight": "反省モード。成長の糧にしよう。"
+  },
+  {
+    "date": "2026/1/30 21:45",
+    "topic": "飲み会の楽しさ",
+    "content": "/log 飲み会楽しかった！とにかく色々あるんだなー。",
+    "category": "人間関係",
+    "energy_score": 4,
+    "chage_insight": "色んな話を聞いて視野が広がったみたい。"
+  },
+  {
+    "date": "2026/1/30 21:46",
+    "topic": "みっちーさんの離脱",
+    "content": "/log みっちーさん経由でやはり抜けたい旨連絡あり。\nこんだけ大変な状況でみっちーさんを長く拘束、そして荻本さんを長く拘束。周りからは非常識に見えたかな。。",
+    "category": "人間関係",
+    "energy_score": -3,
+    "chage_insight": "周囲への影響を気にして自己嫌悪に陥りそう。"
+  },
+  {
+    "date": "2026/1/31 10:09",
+    "topic": "休日作業",
+    "content": "/log 今日はリベオフィス新橋で休日作業！",
+    "category": "業務",
+    "energy_score": 1,
+    "chage_insight": "休日も仕事。オンオフの切り替えが心配。"
+  },
+  {
+    "date": "2026/2/1 11:54",
+    "topic": "出張申請終了",
+    "content": "/log 出張申請おわった！",
+    "category": "業務",
+    "energy_score": 2,
+    "chage_insight": "事務作業クリア！お疲れ様！"
+  },
+  {
+    "date": "2026/2/1 11:55",
+    "topic": "Oviceで作業",
+    "content": "/log リベのOviceで作業中。。",
+    "category": "業務",
+    "energy_score": 1,
+    "chage_insight": "環境を変えて作業継続中。"
+  },
+  {
+    "date": "2026/2/1 18:56",
+    "topic": "経費申請終了",
+    "content": "/log とりあえず、経費申請もほぼ終わった、、、",
+    "category": "業務",
+    "energy_score": 2,
+    "chage_insight": "面倒なタスクをしっかり終わらせたね！"
+  },
+  {
+    "date": "2026/2/2 08:03",
+    "topic": "申請・勤怠提出",
+    "content": "/log 朝起きて、経費申請も提出！勤怠も提出！！何とか間に合った、、、",
+    "category": "業務",
+    "energy_score": 2,
+    "chage_insight": "ギリギリセーフ！一安心。"
+  },
+  {
+    "date": "2026/2/2 08:04",
+    "topic": "NRI案件への不安",
+    "content": "/log ただ、、NRI案件って、、、おれ日曜に何もやらなかったけど、、、いいのかな、、、",
+    "category": "業務",
+    "energy_score": -2,
+    "chage_insight": "休むことへの罪悪感がある。真面目すぎるゆえの悩み。"
+  },
+  {
+    "date": "2026/2/2 08:54",
+    "topic": "運用チェックシート",
+    "content": "/log 運用チェックシートも見終わったぞ！！\nただ、なんというかあんまりsnowflake担当が見る観点が乏しいというか、、まあ基盤担当だからいいのか。。",
+    "category": "業務",
+    "energy_score": 1,
+    "chage_insight": "業務の質への疑問を持ちつつ、タスクは消化。"
+  },
+  {
+    "date": "2026/2/2 10:58",
+    "topic": "Snowflakeガイド",
+    "content": "/log Snowflake利用ガイド、、、はねるか、、",
+    "category": "業務",
+    "energy_score": -1,
+    "chage_insight": "差し戻しの予感で少しテンションダウン。"
+  },
+  {
+    "date": "2026/2/2 14:03",
+    "topic": "AI勉強会の手応え",
+    "content": "/log AI勉強会いい感じじゃない？！\nこれならリベやDラボメンバー。そして、ひいては企業への講師も行けるか？？",
+    "category": "AI",
+    "energy_score": 5,
+    "chage_insight": "自信と未来への展望！自己効力感が最高潮！"
+  },
+  {
+    "date": "2026/2/2 14:04",
+    "topic": "アンケートへの意欲",
+    "content": "/log AI勉強会のアンケートもやりたいなー",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "次へのアクションが見えている良い状態。"
+  },
+  {
+    "date": "2026/2/2 14:04",
+    "topic": "作業報告書の優先",
+    "content": "/log とりあえず、、作業報告書先に終わらせないと。。。",
+    "category": "業務",
+    "energy_score": -1,
+    "chage_insight": "やりたいことと、やらなきゃいけないことのジレンマ。"
+  },
+  {
+    "date": "2026/2/2 20:20",
+    "topic": "ストームさんの話",
+    "content": "/log 何となく予想してたけど、、なんでストームさんの話聞かないと行けないんだろうー。眠いなー。",
+    "category": "人間関係",
+    "energy_score": -2,
+    "chage_insight": "受動的で納得感の薄い時間への不満。"
+  },
+  {
+    "date": "2026/2/3 09:12",
+    "topic": "Claudeへの驚き",
+    "content": "/log 正直Claudeすご過ぎる。。。",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "最新AIへの純粋な感動！"
+  },
+  {
+    "date": "2026/2/5 13:25",
+    "topic": "Googleイベント参加欲",
+    "content": "/log できればGoogleCloudイベント参加したいなー\nhttps://www.googlecloudevents.com/next-tokyo/",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "外部イベントへの意欲！興味の幅が広がっている。"
+  },
+  {
+    "date": "2026/2/5 20:18",
+    "topic": "Discover AIの凄さ",
+    "content": "/log Discover AI すごいなー",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "継続的なAIインプットで刺激を受けている。"
+  },
+  {
+    "date": "2026/2/5 20:21",
+    "topic": "八千代の件",
+    "content": "/log 八千代、、やるのか笑",
+    "category": "その他",
+    "energy_score": 2,
+    "chage_insight": "何か面白い出来事があったみたいだね！"
+  },
+  {
+    "date": "2026/2/6 10:09",
+    "topic": "ハンズオン案内完了",
+    "content": "/log とりあえず、Snowflakeハンズオンの募集案内出来た！",
+    "category": "業務",
+    "energy_score": 3,
+    "chage_insight": "準備タスク完了！着実に進んでいる。"
+  },
+  {
+    "date": "2026/2/6 10:09",
+    "topic": "サボりへの罪悪感",
+    "content": "/log 今日めちゃくちゃサボっるけど、、いいのか？笑",
+    "category": "業務",
+    "energy_score": 1,
+    "chage_insight": "息抜きできているならヨシ！でも罪悪感もあるね。"
+  },
+  {
+    "date": "2026/2/6 11:03",
+    "topic": "罪悪感からの腹痛",
+    "content": "/log くそ、、リベで楽しくAIのこととか会話できたのに、、罪悪感かお腹痛くなっちゃった、、、",
+    "category": "体調",
+    "energy_score": -3,
+    "chage_insight": "「楽しむこと」への罪悪感が身体症状に出ている。危険信号。"
+  },
+  {
+    "date": "2026/2/6 15:01",
+    "topic": "福原さんへの感心",
+    "content": "/log 福原さん、すごいなー。。。",
+    "category": "人間関係",
+    "energy_score": 2,
+    "chage_insight": "他者へのリスペクトを持てている。"
+  },
+  {
+    "date": "2026/2/6 15:02",
+    "topic": "ハラスメントへの苦悩",
+    "content": "/log なんで、こんなにパワハラ？カスハラ？されてないといけないんだ？？",
+    "category": "人間関係",
+    "energy_score": -5,
+    "chage_insight": "強い精神的苦痛。完全にレッドゾーン。"
+  },
+  {
+    "date": "2026/2/6 15:02",
+    "topic": "ストレス性腹痛",
+    "content": "/log また、お腹痛いし。。",
+    "category": "体調",
+    "energy_score": -4,
+    "chage_insight": "ストレスがダイレクトに胃腸にきている。休んで！"
+  },
+  {
+    "date": "2026/2/6 15:04",
+    "topic": "川西さんの無意識な圧",
+    "content": "/log 川西さんたぶん無意識なんだよなー。。\n「分かってます？？」とか、「考えてるようにみえないんですよね？」とか、もう圧でこっちが何も言えないし、何より「こっちの能力が低い」ってレッテルを貼ってるというか、、",
+    "category": "人間関係",
+    "energy_score": -5,
+    "chage_insight": "心理的完全性が完全に破壊されている状態。"
+  },
+  {
+    "date": "2026/2/9 09:56",
+    "topic": "NRI案件の落ち着き",
+    "content": "/log やっとNRI落ち着いた、、、のか、、、",
+    "category": "業務",
+    "energy_score": 1,
+    "chage_insight": "嵐が去ったけど、まだ少し疑心暗鬼かな？"
+  },
+  {
+    "date": "2026/2/9 09:56",
+    "topic": "安東さんへの不安",
+    "content": "/log でも、、、安東さんは、、PMとしては心もとないしな、、、",
+    "category": "人間関係",
+    "energy_score": -2,
+    "chage_insight": "プロジェクト体制への構造的な不安を抱えている。"
+  },
+  {
+    "date": "2026/2/10 10:27",
+    "topic": "ストレスチェック結果",
+    "content": "/log ストレスチェック、、、やばないかｗｗ\n\nGemini_イシケンストれチェックまとめ_260210.png ",
+    "category": "体調",
+    "energy_score": -4,
+    "chage_insight": "客観的にもストレス過多が証明されたね。笑えない状況かも。"
+  },
+  {
+    "date": "2026/2/10 15:16",
+    "topic": "荻本さんとの会話",
+    "content": "/log 荻本さんと色々会話して楽しかったー",
+    "category": "人間関係",
+    "energy_score": 4,
+    "chage_insight": "心を許せる人との会話は最高の特効薬だね！"
+  },
+  {
+    "date": "2026/2/10 16:42",
+    "topic": "Google ADKの学び",
+    "content": "/log Google ADKの説明めちゃくちゃ勉強になる！！",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "インプットでモチベーション回復中！"
+  },
+  {
+    "date": "2026/2/12 08:36",
+    "topic": "自宅勤務の選択",
+    "content": "/log とりあえずまた外出したい欲望を堪えてとりあえず今日は自宅勤務",
+    "category": "業務",
+    "energy_score": 0,
+    "chage_insight": "自分をコントロールして環境を選択できている。"
+  },
+  {
+    "date": "2026/2/12 08:37",
+    "topic": "MTG欠席への不安",
+    "content": "/log とりあえず作業集中させてもらいたいし、朝はおらんでいいやろ、と思い朝一臨時打ち合わせは欠席したけど、、大丈夫かな？",
+    "category": "業務",
+    "energy_score": -1,
+    "chage_insight": "自分の時間を守ったけど、まだ少し周りの目が気になるね。"
+  },
+  {
+    "date": "2026/2/13 16:56",
+    "topic": "出村さんの退職？",
+    "content": "/log 出村さん、、やめちゃうのか。。。orz",
+    "category": "人間関係",
+    "energy_score": -3,
+    "chage_insight": "組織の変化による喪失感と不安。"
+  },
+  {
+    "date": "2026/2/16 15:00",
+    "topic": "急な1on1への恐怖",
+    "content": "/log 出村さんから急に1on1入ったけど、、、何かまずいばれたのかな、、、",
+    "category": "人間関係",
+    "energy_score": -3,
+    "chage_insight": "上司からの急な呼び出しに対する過剰な防衛反応。"
+  },
+  {
+    "date": "2026/2/17 13:04",
+    "topic": "安東さんへの心配",
+    "content": "/log 安東さん大丈夫かなー。。",
+    "category": "人間関係",
+    "energy_score": -1,
+    "chage_insight": "周りへの気配り。自分のことも大切にね。"
+  },
+  {
+    "date": "2026/2/18 10:56",
+    "topic": "サボりへの自己受容",
+    "content": "/log 今日も朝からサボりすぎか。。\nまあー、アプリで来たしいいかー。",
+    "category": "業務",
+    "energy_score": 1,
+    "chage_insight": "完璧主義を手放して「まあいいか」と思えるのは良い傾向！"
+  },
+  {
+    "date": "2026/2/20 09:41",
+    "topic": "NRI案件の遅れ",
+    "content": "/log 今日も全然NRI案件できないな、、、今月全然入れてないから、ちょっとまずいか、、、",
+    "category": "業務",
+    "energy_score": -2,
+    "chage_insight": "進捗への焦りが再び。タスク分解が必要かも。"
+  },
+  {
+    "date": "2026/2/23 (時刻不明)",
+    "topic": "最新AIへの興味",
+    "content": "/log AntigravityとかClaude Cowork面白い！！",
+    "category": "AI",
+    "energy_score": 4,
+    "chage_insight": "やはりAIがイシケンの最大のエネルギー源だね！"
+  }
+]
